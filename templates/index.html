@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MediCare AI — Disease Prediction</title>
+<style>
+  :root { --primary:#2563EB; --secondary:#10B981; --bg:#F8FAFC; --danger:#EF4444; }
+  * { box-sizing: border-box; }
+  body { font-family: 'Inter', system-ui, sans-serif; margin:0; background:var(--bg); color:#1e293b; }
+  header { background:var(--primary); color:#fff; padding:24px 32px; }
+  header h1 { margin:0; font-size:1.6rem; }
+  nav a { color:#fff; margin-right:16px; text-decoration:none; font-weight:600; opacity:.9; }
+  nav a:hover { opacity:1; text-decoration:underline; }
+  main { max-width:900px; margin:40px auto; padding:0 24px; }
+  .card { background:#fff; border-radius:12px; box-shadow:0 4px 6px rgba(0,0,0,0.07); padding:24px; margin-bottom:20px; }
+  code { background:#eef2ff; padding:2px 6px; border-radius:4px; }
+  .endpoint { display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #eee; }
+  .badge { background:var(--secondary); color:#fff; padding:2px 10px; border-radius:20px; font-size:.8rem; font-weight:600; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🏥 MediCare AI</h1>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <div class="card">
+    <h2>Backend is running ✅</h2>
+    <p>This is the API backend for the AI-powered disease prediction and medicine
+    recommendation system. Connect your frontend to the endpoints below.</p>
+  </div>
+  <div class="card">
+    <h3>Available Endpoints</h3>
+    <div class="endpoint"><span><code>POST /predict</code> — disease prediction from symptoms</span><span class="badge">JSON</span></div>
+    <div class="endpoint"><span><code>GET /health</code> — health check</span><span class="badge">JSON</span></div>
+    <div class="endpoint"><span><code>GET /models</code> — model metadata</span><span class="badge">JSON</span></div>
+  </div>
+  <div class="card">
+    <h3>Quick test</h3>
+    <pre style="white-space:pre-wrap; background:#0f172a; color:#e2e8f0; padding:16px; border-radius:8px;">curl -X POST http://localhost:5000/predict \
+  -H "Content-Type: application/json" \
+  -d '{"fever":1,"cough":1,"fatigue":0,"breathing":0,"age":45,"gender":1,"bloodPressure":1,"cholesterol":1}'</pre>
+  </div>
+</main>
+</body>
+</html>
