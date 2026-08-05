@@ -288,6 +288,7 @@ Cholecystitis,No,No,Yes,No,70,Male,1,1,Negative,1.8120022,-0.72391534,-0.5767768
 Chronic Obstructive Pulmonary Disease (COPD),No,Yes,Yes,Yes,70,Male,1,2,Negative,1.8120022,-0.72391534,0.94818604,High,66+,3
 Osteoporosis,Yes,No,No,No,70,Male,1,1,Negative,1.8120022,-0.72391534,-0.5767768,Medium,66+,1
 Parkinson's Disease,No,No,Yes,No,70,Male,1,1,Negative,1.8120022,-0.72391534,-0.5767768,High,66+,1
+Prostate Cancer,Yes,Yes,No,No,70,Male,2,1,Negative,1.8120022,0.97169846,-0.5767768,High,66+,2
 Schizophrenia,No,Yes,Yes,No,70,Male,1,1,Negative,1.8120022,-0.72391534,-0.5767768,Medium,66+,2
 Gout,Yes,No,Yes,No,70,Female,1,2,Positive,1.8120022,-0.72391534,0.94818604,Medium,66+,2
 Migraine,No,No,Yes,No,70,Female,1,1,Positive,1.8120022,-0.72391534,-0.5767768,Medium,66+,1
