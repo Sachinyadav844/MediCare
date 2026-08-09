@@ -1,0 +1,47 @@
+frontend/
+├─ public/
+│  └─ index.html
+├─ assets/
+│  ├─ images/
+│  ├─ icons/
+│  └─ fonts/
+├─ src/
+│  ├─ components/
+│  │  ├─ Navbar/
+│  │  ├─ Hero/
+│  │  ├─ Footer/
+│  │  ├─ Sidebar/
+│  │  ├─ Cards/
+│  │  ├─ Buttons/
+│  │  ├─ Forms/
+│  │  ├─ Charts/
+│  │  ├─ Loader/
+│  │  ├─ Modal/
+│  │  ├─ FAQ/
+│  │  ├─ Testimonials/
+│  │  └─ ContactForm/
+│  ├─ layouts/
+│  │  ├─ MainLayout/
+│  │  └─ DashboardLayout/
+│  ├─ pages/
+│  │  ├─ Home/
+│  │  ├─ About/
+│  │  ├─ Contact/
+│  │  ├─ Prediction/
+│  │  ├─ Dashboard/
+│  │  ├─ Login/
+│  │  ├─ Register/
+│  │  ├─ ForgotPassword/
+│  │  ├─ PatientHistory/
+│  │  ├─ Reports/
+│  │  ├─ Doctors/
+│  │  ├─ Settings/
+│  │  └─ NotFound/
+│  ├─ hooks/
+│  ├─ services/
+│  ├─ styles/
+│  ├─ context/
+│  ├─ utils/
+│  ├─ constants/
+│  ├─ App.tsx
+│  └─ main.tsx

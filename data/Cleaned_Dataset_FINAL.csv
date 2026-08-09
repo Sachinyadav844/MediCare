@@ -1,0 +1,301 @@
+disease,fever,cough,fatigue,difficulty_breathing,age,gender,blood_pressure,cholesterol_level,outcome_variable,age_scaled,bp_scaled,chol_scaled,risk_level,age_group,symptom_count
+Influenza,Yes,No,Yes,Yes,19,Female,0,1,Positive,-2.0911596,-2.4195292,-0.5767768,Low,19-35,3
+Common Cold,No,Yes,Yes,No,25,Female,1,1,Negative,-1.6319642,-0.72391534,-0.5767768,Low,19-35,2
+Eczema,No,Yes,Yes,No,25,Female,1,1,Negative,-1.6319642,-0.72391534,-0.5767768,Medium,19-35,2
+Asthma,Yes,Yes,No,Yes,25,Male,1,1,Positive,-1.6319642,-0.72391534,-0.5767768,Medium,19-35,3
+Eczema,Yes,No,No,No,25,Female,1,1,Positive,-1.6319642,-0.72391534,-0.5767768,Medium,19-35,1
+Influenza,Yes,Yes,Yes,Yes,25,Female,1,1,Positive,-1.6319642,-0.72391534,-0.5767768,Low,19-35,4
+Hyperthyroidism,No,Yes,No,No,28,Female,1,1,Negative,-1.4023664,-0.72391534,-0.5767768,Medium,19-35,1
+Asthma,Yes,No,No,Yes,28,Male,2,1,Positive,-1.4023664,0.97169846,-0.5767768,Medium,19-35,2
+Allergic Rhinitis,No,Yes,Yes,No,29,Female,1,0,Negative,-1.3258338,-0.72391534,-2.1017396,Low,19-35,2
+Anxiety Disorders,No,Yes,No,No,29,Female,1,2,Negative,-1.3258338,-0.72391534,0.94818604,Medium,19-35,1
+Common Cold,No,No,No,No,29,Female,0,1,Negative,-1.3258338,-2.4195292,-0.5767768,Low,19-35,0
+Diabetes,No,No,No,No,29,Male,0,1,Negative,-1.3258338,-2.4195292,-0.5767768,Medium,19-35,0
+Gastroenteritis,No,Yes,No,No,29,Female,1,1,Negative,-1.3258338,-0.72391534,-0.5767768,Medium,19-35,1
+Pancreatitis,Yes,No,No,No,29,Female,2,1,Negative,-1.3258338,0.97169846,-0.5767768,High,19-35,1
+Rheumatoid Arthritis,No,Yes,Yes,Yes,29,Female,2,2,Negative,-1.3258338,0.97169846,0.94818604,Medium,19-35,3
+Depression,Yes,Yes,Yes,Yes,29,Male,2,1,Positive,-1.3258338,0.97169846,-0.5767768,Medium,19-35,4
+Liver Cancer,Yes,Yes,Yes,Yes,29,Female,1,1,Positive,-1.3258338,-0.72391534,-0.5767768,High,19-35,4
+Stroke,Yes,Yes,Yes,Yes,29,Female,1,1,Positive,-1.3258338,-0.72391534,-0.5767768,High,19-35,4
+Urinary Tract Infection (UTI),Yes,Yes,Yes,No,29,Male,2,2,Positive,-1.3258338,0.97169846,0.94818604,Low,19-35,3
+Dengue Fever,Yes,No,Yes,No,30,Female,1,1,Negative,-1.2493012,-0.72391534,-0.5767768,Low,19-35,2
+Eczema,No,Yes,Yes,No,30,Male,2,2,Negative,-1.2493012,0.97169846,0.94818604,Medium,19-35,2
+Gastroenteritis,Yes,Yes,Yes,No,30,Male,2,2,Negative,-1.2493012,0.97169846,0.94818604,Medium,19-35,3
+Hepatitis,Yes,Yes,Yes,Yes,30,Male,2,1,Negative,-1.2493012,0.97169846,-0.5767768,Medium,19-35,4
+Kidney Cancer,No,No,Yes,No,30,Male,1,1,Negative,-1.2493012,-0.72391534,-0.5767768,High,19-35,1
+Migraine,Yes,No,No,No,30,Female,1,1,Negative,-1.2493012,-0.72391534,-0.5767768,Medium,19-35,1
+Migraine,No,Yes,Yes,No,30,Female,1,1,Negative,-1.2493012,-0.72391534,-0.5767768,Medium,19-35,2
+Muscular Dystrophy,No,No,Yes,No,30,Male,2,2,Negative,-1.2493012,0.97169846,0.94818604,Medium,19-35,1
+Sinusitis,No,Yes,Yes,No,30,Male,1,1,Negative,-1.2493012,-0.72391534,-0.5767768,Low,19-35,2
+Ulcerative Colitis,Yes,Yes,No,No,30,Female,1,1,Negative,-1.2493012,-0.72391534,-0.5767768,Medium,19-35,2
+Ulcerative Colitis,No,Yes,Yes,No,30,Female,1,1,Negative,-1.2493012,-0.72391534,-0.5767768,Medium,19-35,2
+Asthma,Yes,Yes,No,Yes,30,Female,1,1,Positive,-1.2493012,-0.72391534,-0.5767768,Medium,19-35,3
+Asthma,Yes,Yes,Yes,Yes,30,Female,1,1,Positive,-1.2493012,-0.72391534,-0.5767768,Medium,19-35,4
+Bipolar Disorder,No,No,Yes,No,30,Female,2,2,Positive,-1.2493012,0.97169846,0.94818604,Medium,19-35,1
+Bronchitis,Yes,Yes,No,Yes,30,Female,0,1,Positive,-1.2493012,-2.4195292,-0.5767768,Low,19-35,3
+Bronchitis,Yes,Yes,Yes,Yes,30,Male,2,2,Positive,-1.2493012,0.97169846,0.94818604,Low,19-35,4
+Cerebral Palsy,No,No,Yes,Yes,30,Female,1,1,Positive,-1.2493012,-0.72391534,-0.5767768,Medium,19-35,2
+Colorectal Cancer,No,No,Yes,No,30,Female,1,2,Positive,-1.2493012,-0.72391534,0.94818604,High,19-35,1
+Eczema,Yes,No,No,No,30,Male,2,2,Positive,-1.2493012,0.97169846,0.94818604,Medium,19-35,1
+Hypertensive Heart Disease,No,No,Yes,No,30,Female,2,2,Positive,-1.2493012,0.97169846,0.94818604,Medium,19-35,1
+Influenza,Yes,Yes,Yes,No,30,Male,2,1,Positive,-1.2493012,0.97169846,-0.5767768,Low,19-35,3
+Influenza,Yes,Yes,Yes,Yes,30,Female,1,1,Positive,-1.2493012,-0.72391534,-0.5767768,Low,19-35,4
+Multiple Sclerosis,No,No,Yes,No,30,Female,2,2,Positive,-1.2493012,0.97169846,0.94818604,Medium,19-35,1
+Myocardial Infarction (Heart Attack),Yes,Yes,Yes,Yes,30,Female,2,2,Positive,-1.2493012,0.97169846,0.94818604,Medium,19-35,4
+Urinary Tract Infection (UTI),Yes,No,No,No,30,Female,1,1,Positive,-1.2493012,-0.72391534,-0.5767768,Medium,19-35,1
+Asthma,No,No,No,Yes,31,Male,1,0,Negative,-1.1727687,-0.72391534,-2.1017396,Medium,19-35,1
+Osteoporosis,No,No,No,Yes,31,Male,0,1,Negative,-1.1727687,-2.4195292,-0.5767768,Medium,19-35,1
+Common Cold,Yes,No,Yes,Yes,31,Male,2,2,Positive,-1.1727687,0.97169846,0.94818604,Low,19-35,3
+Migraine,Yes,No,No,No,31,Female,1,1,Positive,-1.1727687,-0.72391534,-0.5767768,Medium,19-35,1
+Pneumonia,Yes,No,Yes,Yes,32,Female,2,1,Positive,-1.0962361,0.97169846,-0.5767768,Low,19-35,3
+Allergic Rhinitis,No,No,Yes,No,35,Female,1,0,Negative,-0.8666383,-0.72391534,-2.1017396,Low,19-35,1
+Asthma,No,Yes,Yes,Yes,35,Female,1,2,Negative,-0.8666383,-0.72391534,0.94818604,Medium,19-35,3
+Asthma,Yes,Yes,Yes,Yes,35,Female,1,1,Negative,-0.8666383,-0.72391534,-0.5767768,Medium,19-35,4
+Asthma,No,Yes,Yes,Yes,35,Female,2,1,Negative,-0.8666383,0.97169846,-0.5767768,Medium,19-35,3
+Atherosclerosis,No,No,Yes,No,35,Male,1,1,Negative,-0.8666383,-0.72391534,-0.5767768,Medium,19-35,1
+Chronic Obstructive Pulmonary Disease (COPD),Yes,Yes,Yes,Yes,35,Male,1,1,Negative,-0.8666383,-0.72391534,-0.5767768,Medium,19-35,4
+Common Cold,Yes,Yes,Yes,No,35,Male,2,1,Negative,-0.8666383,0.97169846,-0.5767768,Low,19-35,3
+Eczema,No,Yes,No,No,35,Male,2,1,Negative,-0.8666383,0.97169846,-0.5767768,Medium,19-35,1
+Epilepsy,No,No,Yes,No,35,Male,2,2,Negative,-0.8666383,0.97169846,0.94818604,Medium,19-35,1
+Hypertension,Yes,Yes,Yes,No,35,Female,2,1,Negative,-0.8666383,0.97169846,-0.5767768,Medium,19-35,3
+Hyperthyroidism,Yes,Yes,Yes,No,35,Female,1,1,Negative,-0.8666383,-0.72391534,-0.5767768,Medium,19-35,3
+Obsessive-Compulsive Disorder (OCD),No,No,Yes,No,35,Male,1,1,Negative,-0.8666383,-0.72391534,-0.5767768,Medium,19-35,1
+Pneumonia,Yes,Yes,Yes,Yes,35,Female,1,1,Negative,-0.8666383,-0.72391534,-0.5767768,Low,19-35,4
+Psoriasis,Yes,No,No,No,35,Female,1,0,Negative,-0.8666383,-0.72391534,-2.1017396,Medium,19-35,1
+Psoriasis,No,Yes,Yes,No,35,Female,1,0,Negative,-0.8666383,-0.72391534,-2.1017396,Medium,19-35,2
+Rubella,Yes,No,Yes,No,35,Female,2,1,Negative,-0.8666383,0.97169846,-0.5767768,Low,19-35,2
+Urinary Tract Infection (UTI),No,Yes,Yes,No,35,Male,2,2,Negative,-0.8666383,0.97169846,0.94818604,Medium,19-35,2
+Asthma,Yes,Yes,No,Yes,35,Male,1,1,Positive,-0.8666383,-0.72391534,-0.5767768,Medium,19-35,3
+Cirrhosis,No,No,Yes,No,35,Female,1,2,Positive,-0.8666383,-0.72391534,0.94818604,High,19-35,1
+Conjunctivitis (Pink Eye),No,Yes,No,No,35,Female,2,2,Positive,-0.8666383,0.97169846,0.94818604,Low,19-35,1
+Depression,No,No,Yes,No,35,Female,1,2,Positive,-0.8666383,-0.72391534,0.94818604,Medium,19-35,1
+Gastroenteritis,Yes,No,Yes,Yes,35,Male,0,2,Positive,-0.8666383,-2.4195292,0.94818604,Medium,19-35,3
+Hyperthyroidism,Yes,Yes,Yes,No,35,Male,2,2,Positive,-0.8666383,0.97169846,0.94818604,Medium,19-35,3
+Kidney Cancer,No,No,Yes,No,35,Male,2,2,Positive,-0.8666383,0.97169846,0.94818604,High,19-35,1
+Liver Cancer,No,No,Yes,No,35,Female,2,2,Positive,-0.8666383,0.97169846,0.94818604,High,19-35,1
+Liver Disease,No,No,Yes,No,35,Male,2,2,Positive,-0.8666383,0.97169846,0.94818604,High,19-35,1
+Malaria,Yes,No,No,No,35,Male,2,2,Positive,-0.8666383,0.97169846,0.94818604,Medium,19-35,1
+Migraine,No,Yes,Yes,No,35,Male,2,2,Positive,-0.8666383,0.97169846,0.94818604,Medium,19-35,2
+Migraine,Yes,No,No,No,35,Male,2,2,Positive,-0.8666383,0.97169846,0.94818604,Medium,19-35,1
+Pancreatitis,No,No,Yes,No,35,Male,1,2,Positive,-0.8666383,-0.72391534,0.94818604,High,19-35,1
+Rheumatoid Arthritis,Yes,Yes,Yes,No,35,Male,1,0,Positive,-0.8666383,-0.72391534,-2.1017396,Medium,19-35,3
+Rheumatoid Arthritis,No,No,Yes,No,35,Female,1,0,Positive,-0.8666383,-0.72391534,-2.1017396,Medium,19-35,1
+Spina Bifida,No,No,Yes,No,35,Female,1,1,Positive,-0.8666383,-0.72391534,-0.5767768,High,19-35,1
+Ulcerative Colitis,No,No,Yes,No,35,Male,2,2,Positive,-0.8666383,0.97169846,0.94818604,Medium,19-35,1
+Ulcerative Colitis,Yes,No,No,No,35,Male,2,2,Positive,-0.8666383,0.97169846,0.94818604,Medium,19-35,1
+Urinary Tract Infection (UTI),Yes,No,Yes,No,35,Female,1,2,Positive,-0.8666383,-0.72391534,0.94818604,Low,19-35,2
+Allergic Rhinitis,No,Yes,No,No,38,Female,0,1,Negative,-0.63704056,-2.4195292,-0.5767768,Low,36-50,1
+Depression,No,No,No,No,38,Female,1,2,Negative,-0.63704056,-0.72391534,0.94818604,Medium,36-50,0
+Gastroenteritis,No,No,No,No,38,Male,1,0,Negative,-0.63704056,-0.72391534,-2.1017396,Medium,36-50,0
+Influenza,No,No,No,No,38,Male,1,1,Negative,-0.63704056,-0.72391534,-0.5767768,Low,36-50,0
+Kidney Disease,No,No,Yes,No,38,Female,0,1,Negative,-0.63704056,-2.4195292,-0.5767768,High,36-50,1
+Liver Cancer,Yes,Yes,No,No,38,Female,2,1,Negative,-0.63704056,0.97169846,-0.5767768,High,36-50,2
+Liver Disease,No,Yes,No,Yes,38,Male,0,1,Negative,-0.63704056,-2.4195292,-0.5767768,High,36-50,2
+Osteoporosis,No,Yes,No,No,38,Female,1,2,Negative,-0.63704056,-0.72391534,0.94818604,Medium,36-50,1
+Stroke,Yes,Yes,No,No,38,Female,2,1,Negative,-0.63704056,0.97169846,-0.5767768,High,36-50,2
+Anxiety Disorders,Yes,No,Yes,Yes,38,Male,2,2,Positive,-0.63704056,0.97169846,0.94818604,Medium,36-50,3
+Diabetes,Yes,No,Yes,Yes,38,Male,2,0,Positive,-0.63704056,0.97169846,-2.1017396,Medium,36-50,3
+Migraine,Yes,Yes,No,No,38,Male,2,2,Positive,-0.63704056,0.97169846,0.94818604,Medium,36-50,2
+Osteoarthritis,Yes,Yes,Yes,No,38,Male,2,2,Positive,-0.63704056,0.97169846,0.94818604,Medium,36-50,3
+Pneumonia,Yes,Yes,Yes,Yes,38,Male,1,1,Positive,-0.63704056,-0.72391534,-0.5767768,Low,36-50,4
+Klinefelter Syndrome,No,No,Yes,No,39,Female,1,1,Positive,-0.560508,-0.72391534,-0.5767768,Medium,36-50,1
+Acne,No,No,Yes,No,40,Male,1,1,Negative,-0.4839754,-0.72391534,-0.5767768,Low,36-50,1
+Brain Tumor,No,No,Yes,No,40,Male,1,1,Negative,-0.4839754,-0.72391534,-0.5767768,High,36-50,1
+Bronchitis,No,Yes,No,Yes,40,Female,1,1,Negative,-0.4839754,-0.72391534,-0.5767768,Low,36-50,2
+Cystic Fibrosis,No,No,Yes,Yes,40,Male,2,2,Negative,-0.4839754,0.97169846,0.94818604,Medium,36-50,2
+Diabetes,Yes,No,No,No,40,Female,2,2,Negative,-0.4839754,0.97169846,0.94818604,Medium,36-50,1
+Glaucoma,No,No,Yes,No,40,Male,2,1,Negative,-0.4839754,0.97169846,-0.5767768,Medium,36-50,1
+Osteoarthritis,No,No,Yes,No,40,Male,2,1,Negative,-0.4839754,0.97169846,-0.5767768,Medium,36-50,1
+Rabies,Yes,Yes,No,No,40,Female,2,1,Negative,-0.4839754,0.97169846,-0.5767768,High,36-50,2
+Asthma,Yes,No,Yes,No,40,Male,0,1,Positive,-0.4839754,-2.4195292,-0.5767768,Medium,36-50,2
+Asthma,Yes,Yes,No,Yes,40,Female,1,1,Positive,-0.4839754,-0.72391534,-0.5767768,Medium,36-50,3
+Asthma,No,No,Yes,Yes,40,Male,2,2,Positive,-0.4839754,0.97169846,0.94818604,Medium,36-50,2
+Asthma,Yes,No,Yes,Yes,40,Male,1,2,Positive,-0.4839754,-0.72391534,0.94818604,Medium,36-50,3
+Chickenpox,No,Yes,No,No,40,Male,1,2,Positive,-0.4839754,-0.72391534,0.94818604,Low,36-50,1
+Coronary Artery Disease,No,No,Yes,No,40,Female,2,2,Positive,-0.4839754,0.97169846,0.94818604,High,36-50,1
+"Eating Disorders (Anorexia, Bulimia)",No,No,Yes,No,40,Female,2,2,Positive,-0.4839754,0.97169846,0.94818604,Medium,36-50,1
+Fibromyalgia,No,No,Yes,No,40,Female,2,2,Positive,-0.4839754,0.97169846,0.94818604,Medium,36-50,1
+Gastroenteritis,Yes,Yes,Yes,No,40,Male,2,2,Positive,-0.4839754,0.97169846,0.94818604,Medium,36-50,3
+Hemophilia,No,No,Yes,No,40,Female,1,1,Positive,-0.4839754,-0.72391534,-0.5767768,High,36-50,1
+Hyperthyroidism,No,No,Yes,No,40,Male,2,2,Positive,-0.4839754,0.97169846,0.94818604,Medium,36-50,1
+Hypoglycemia,No,No,Yes,No,40,Female,2,2,Positive,-0.4839754,0.97169846,0.94818604,Medium,36-50,1
+Lymphoma,No,Yes,No,No,40,Female,1,2,Positive,-0.4839754,-0.72391534,0.94818604,High,36-50,1
+Pneumonia,Yes,Yes,Yes,Yes,40,Female,1,2,Positive,-0.4839754,-0.72391534,0.94818604,Low,36-50,4
+Psoriasis,No,Yes,Yes,No,40,Male,2,1,Positive,-0.4839754,0.97169846,-0.5767768,Medium,36-50,2
+Psoriasis,Yes,No,No,No,40,Male,2,1,Positive,-0.4839754,0.97169846,-0.5767768,Medium,36-50,1
+Psoriasis,No,Yes,No,No,40,Female,1,2,Positive,-0.4839754,-0.72391534,0.94818604,Medium,36-50,1
+Tuberculosis,Yes,Yes,Yes,Yes,40,Male,2,2,Positive,-0.4839754,0.97169846,0.94818604,Medium,36-50,4
+Anxiety Disorders,No,No,No,No,42,Male,0,1,Negative,-0.33091024,-2.4195292,-0.5767768,Medium,36-50,0
+Common Cold,Yes,Yes,No,No,42,Female,2,2,Negative,-0.33091024,0.97169846,0.94818604,Low,36-50,2
+Depression,Yes,No,No,Yes,42,Male,2,1,Negative,-0.33091024,0.97169846,-0.5767768,Medium,36-50,2
+Influenza,No,Yes,No,No,42,Female,1,2,Negative,-0.33091024,-0.72391534,0.94818604,Low,36-50,1
+Kidney Cancer,Yes,No,No,No,42,Female,1,1,Negative,-0.33091024,-0.72391534,-0.5767768,High,36-50,1
+Liver Cancer,Yes,No,Yes,Yes,42,Male,1,0,Negative,-0.33091024,-0.72391534,-2.1017396,High,36-50,3
+Liver Disease,Yes,No,No,Yes,42,Female,1,1,Negative,-0.33091024,-0.72391534,-0.5767768,High,36-50,2
+Lung Cancer,Yes,No,Yes,Yes,42,Male,1,0,Negative,-0.33091024,-0.72391534,-2.1017396,High,36-50,3
+Migraine,Yes,Yes,Yes,No,42,Male,2,2,Negative,-0.33091024,0.97169846,0.94818604,Medium,36-50,3
+Osteoarthritis,No,No,Yes,No,42,Male,1,0,Negative,-0.33091024,-0.72391534,-2.1017396,Medium,36-50,1
+Stroke,Yes,No,Yes,No,42,Male,1,0,Negative,-0.33091024,-0.72391534,-2.1017396,High,36-50,2
+Urinary Tract Infection (UTI),No,Yes,Yes,Yes,42,Female,1,0,Negative,-0.33091024,-0.72391534,-2.1017396,Low,36-50,3
+Diabetes,Yes,Yes,Yes,No,42,Male,2,1,Positive,-0.33091024,0.97169846,-0.5767768,Medium,36-50,3
+Hypothyroidism,Yes,Yes,Yes,No,42,Female,2,2,Positive,-0.33091024,0.97169846,0.94818604,Medium,36-50,3
+Kidney Disease,Yes,No,Yes,No,42,Female,2,0,Positive,-0.33091024,0.97169846,-2.1017396,High,36-50,2
+Pneumonia,No,Yes,Yes,Yes,43,Female,2,1,Positive,-0.25437763,0.97169846,-0.5767768,Low,36-50,3
+Allergic Rhinitis,No,Yes,Yes,No,45,Male,2,1,Negative,-0.10131247,0.97169846,-0.5767768,Low,36-50,2
+Autism Spectrum Disorder (ASD),No,No,Yes,No,45,Male,1,1,Negative,-0.10131247,-0.72391534,-0.5767768,Medium,36-50,1
+Crohn's Disease,Yes,No,Yes,No,45,Male,2,1,Negative,-0.10131247,0.97169846,-0.5767768,Medium,36-50,2
+Hepatitis,Yes,No,Yes,No,45,Female,2,2,Negative,-0.10131247,0.97169846,0.94818604,Medium,36-50,2
+Hyperglycemia,No,No,Yes,No,45,Male,1,1,Negative,-0.10131247,-0.72391534,-0.5767768,Medium,36-50,1
+Kidney Cancer,No,Yes,Yes,Yes,45,Male,1,0,Negative,-0.10131247,-0.72391534,-2.1017396,High,36-50,3
+Kidney Disease,Yes,Yes,No,No,45,Male,1,2,Negative,-0.10131247,-0.72391534,0.94818604,High,36-50,2
+Melanoma,Yes,No,Yes,No,45,Male,2,1,Negative,-0.10131247,0.97169846,-0.5767768,High,36-50,2
+Migraine,No,No,No,No,45,Female,0,1,Negative,-0.10131247,-2.4195292,-0.5767768,Medium,36-50,0
+Ovarian Cancer,No,No,Yes,No,45,Male,1,1,Negative,-0.10131247,-0.72391534,-0.5767768,High,36-50,1
+Pancreatitis,No,Yes,Yes,Yes,45,Male,1,0,Negative,-0.10131247,-0.72391534,-2.1017396,High,36-50,3
+Rheumatoid Arthritis,Yes,No,No,No,45,Male,1,1,Negative,-0.10131247,-0.72391534,-0.5767768,Medium,36-50,1
+Stroke,No,No,Yes,No,45,Male,1,1,Negative,-0.10131247,-0.72391534,-0.5767768,High,36-50,1
+Turner Syndrome,No,No,Yes,No,45,Male,2,2,Negative,-0.10131247,0.97169846,0.94818604,Medium,36-50,1
+Urinary Tract Infection (UTI),No,No,No,No,45,Female,0,1,Negative,-0.10131247,-2.4195292,-0.5767768,Low,36-50,0
+Zika Virus,No,Yes,Yes,No,45,Female,2,2,Negative,-0.10131247,0.97169846,0.94818604,Low,36-50,2
+Allergic Rhinitis,Yes,Yes,Yes,No,45,Male,2,1,Positive,-0.10131247,0.97169846,-0.5767768,Low,36-50,3
+Anxiety Disorders,Yes,Yes,Yes,No,45,Male,2,1,Positive,-0.10131247,0.97169846,-0.5767768,Medium,36-50,3
+Asthma,Yes,Yes,No,Yes,45,Male,1,1,Positive,-0.10131247,-0.72391534,-0.5767768,Medium,36-50,3
+Cataracts,No,No,Yes,No,45,Female,1,2,Positive,-0.10131247,-0.72391534,0.94818604,Medium,36-50,1
+Crohn's Disease,No,No,Yes,No,45,Female,2,2,Positive,-0.10131247,0.97169846,0.94818604,Medium,36-50,1
+Crohn's Disease,Yes,Yes,Yes,No,45,Female,2,2,Positive,-0.10131247,0.97169846,0.94818604,Medium,36-50,3
+Depression,No,No,Yes,No,45,Female,2,2,Positive,-0.10131247,0.97169846,0.94818604,Medium,36-50,1
+Diabetes,Yes,No,Yes,No,45,Female,2,2,Positive,-0.10131247,0.97169846,0.94818604,Medium,36-50,2
+Diabetes,No,Yes,Yes,No,45,Male,1,2,Positive,-0.10131247,-0.72391534,0.94818604,Medium,36-50,2
+Hypertension,Yes,No,Yes,No,45,Male,1,2,Positive,-0.10131247,-0.72391534,0.94818604,Medium,36-50,2
+Hypothyroidism,No,No,Yes,No,45,Female,2,2,Positive,-0.10131247,0.97169846,0.94818604,Medium,36-50,1
+Liver Disease,Yes,Yes,Yes,No,45,Female,1,2,Positive,-0.10131247,-0.72391534,0.94818604,High,36-50,3
+Multiple Sclerosis,Yes,No,No,No,45,Female,2,2,Positive,-0.10131247,0.97169846,0.94818604,Medium,36-50,1
+Osteoarthritis,Yes,No,Yes,Yes,45,Male,2,1,Positive,-0.10131247,0.97169846,-0.5767768,Medium,36-50,3
+Osteoporosis,Yes,Yes,Yes,No,45,Female,1,2,Positive,-0.10131247,-0.72391534,0.94818604,Medium,36-50,3
+Pneumocystis Pneumonia (PCP),Yes,Yes,Yes,No,45,Female,2,2,Positive,-0.10131247,0.97169846,0.94818604,High,36-50,3
+Pneumonia,Yes,Yes,Yes,Yes,45,Male,2,2,Positive,-0.10131247,0.97169846,0.94818604,Low,36-50,4
+Scoliosis,No,No,No,No,45,Female,2,2,Positive,-0.10131247,0.97169846,0.94818604,Medium,36-50,0
+Sickle Cell Anemia,No,No,Yes,No,45,Female,1,1,Positive,-0.10131247,-0.72391534,-0.5767768,High,36-50,1
+Tetanus,No,No,Yes,No,45,Male,1,2,Positive,-0.10131247,-0.72391534,0.94818604,Medium,36-50,1
+Hypertension,No,No,No,No,48,Female,0,2,Negative,0.12828527,-2.4195292,0.94818604,Medium,36-50,0
+Hypothyroidism,No,No,Yes,No,48,Male,1,2,Negative,0.12828527,-0.72391534,0.94818604,Medium,36-50,1
+Allergic Rhinitis,Yes,No,No,No,50,Male,2,2,Negative,0.28135043,0.97169846,0.94818604,Low,36-50,1
+Anemia,No,No,Yes,No,50,Male,1,1,Negative,0.28135043,-0.72391534,-0.5767768,Medium,36-50,1
+Anxiety Disorders,No,No,Yes,No,50,Male,1,1,Negative,0.28135043,-0.72391534,-0.5767768,Medium,36-50,1
+Cholera,Yes,No,Yes,Yes,50,Female,2,2,Negative,0.28135043,0.97169846,0.94818604,Low,36-50,3
+Crohn's Disease,Yes,Yes,Yes,No,50,Male,1,2,Negative,0.28135043,-0.72391534,0.94818604,Medium,36-50,3
+Crohn's Disease,No,No,Yes,No,50,Male,1,2,Negative,0.28135043,-0.72391534,0.94818604,Medium,36-50,1
+Depression,No,Yes,Yes,No,50,Female,0,0,Negative,0.28135043,-2.4195292,-2.1017396,Medium,36-50,2
+Diabetes,No,Yes,No,No,50,Male,1,2,Negative,0.28135043,-0.72391534,0.94818604,Medium,36-50,1
+Endometriosis,Yes,No,No,No,50,Male,2,1,Negative,0.28135043,0.97169846,-0.5767768,Medium,36-50,1
+Hypertension,No,Yes,No,No,50,Female,1,0,Negative,0.28135043,-0.72391534,-2.1017396,Medium,36-50,1
+Hypothyroidism,Yes,Yes,Yes,No,50,Male,1,2,Negative,0.28135043,-0.72391534,0.94818604,Medium,36-50,3
+Kidney Cancer,No,Yes,No,No,50,Male,0,2,Negative,0.28135043,-2.4195292,0.94818604,High,36-50,1
+Kidney Disease,No,Yes,No,Yes,50,Male,1,1,Negative,0.28135043,-0.72391534,-0.5767768,High,36-50,2
+Pancreatitis,No,Yes,No,No,50,Male,0,2,Negative,0.28135043,-2.4195292,0.94818604,High,36-50,1
+Rheumatoid Arthritis,No,Yes,No,No,50,Female,0,1,Negative,0.28135043,-2.4195292,-0.5767768,Medium,36-50,1
+Sepsis,Yes,Yes,Yes,No,50,Male,1,1,Negative,0.28135043,-0.72391534,-0.5767768,High,36-50,3
+Sleep Apnea,Yes,No,Yes,Yes,50,Male,2,2,Negative,0.28135043,0.97169846,0.94818604,Medium,36-50,3
+Urinary Tract Infection (UTI),Yes,Yes,No,Yes,50,Male,2,1,Negative,0.28135043,0.97169846,-0.5767768,Low,36-50,3
+Asthma,Yes,Yes,Yes,Yes,50,Female,1,2,Positive,0.28135043,-0.72391534,0.94818604,Medium,36-50,4
+Bronchitis,Yes,Yes,Yes,Yes,50,Male,2,2,Positive,0.28135043,0.97169846,0.94818604,Low,36-50,4
+Down Syndrome,No,No,Yes,No,50,Female,2,2,Positive,0.28135043,0.97169846,0.94818604,Medium,36-50,1
+Ebola Virus,Yes,Yes,Yes,Yes,50,Male,1,1,Positive,0.28135043,-0.72391534,-0.5767768,High,36-50,4
+Eczema,No,Yes,No,No,50,Female,2,2,Positive,0.28135043,0.97169846,0.94818604,Medium,36-50,1
+Gastroenteritis,Yes,Yes,Yes,Yes,50,Female,2,1,Positive,0.28135043,0.97169846,-0.5767768,Medium,36-50,4
+Klinefelter Syndrome,No,No,Yes,No,50,Female,1,1,Positive,0.28135043,-0.72391534,-0.5767768,Medium,36-50,1
+Liver Cancer,No,Yes,Yes,Yes,50,Male,2,2,Positive,0.28135043,0.97169846,0.94818604,High,36-50,3
+Lyme Disease,Yes,No,No,No,50,Male,1,2,Positive,0.28135043,-0.72391534,0.94818604,Medium,36-50,1
+Pancreatic Cancer,No,No,Yes,No,50,Female,2,2,Positive,0.28135043,0.97169846,0.94818604,High,36-50,1
+Pneumothorax,No,No,Yes,Yes,50,Female,2,2,Positive,0.28135043,0.97169846,0.94818604,Medium,36-50,2
+Stroke,No,Yes,Yes,Yes,50,Male,2,2,Positive,0.28135043,0.97169846,0.94818604,High,36-50,3
+Ulcerative Colitis,No,Yes,Yes,No,50,Female,1,2,Positive,0.28135043,-0.72391534,0.94818604,Medium,36-50,2
+Hypertension,Yes,Yes,No,No,52,Male,1,0,Negative,0.4344156,-0.72391534,-2.1017396,Medium,51-65,2
+Multiple Sclerosis,No,Yes,Yes,No,52,Male,1,1,Negative,0.4344156,-0.72391534,-0.5767768,Medium,51-65,2
+Appendicitis,Yes,No,Yes,No,55,Male,1,1,Negative,0.6640134,-0.72391534,-0.5767768,Low,51-65,2
+Bronchitis,No,No,Yes,Yes,55,Male,2,2,Negative,0.6640134,0.97169846,0.94818604,Low,51-65,2
+Bronchitis,Yes,Yes,Yes,Yes,55,Male,2,1,Negative,0.6640134,0.97169846,-0.5767768,Low,51-65,4
+Common Cold,Yes,No,Yes,Yes,55,Male,1,0,Negative,0.6640134,-0.72391534,-2.1017396,Low,51-65,3
+Diabetes,No,Yes,No,No,55,Female,1,2,Negative,0.6640134,-0.72391534,0.94818604,Medium,51-65,1
+Esophageal Cancer,No,No,Yes,No,55,Male,1,1,Negative,0.6640134,-0.72391534,-0.5767768,Medium,51-65,1
+HIV/AIDS,Yes,No,No,No,55,Female,2,2,Negative,0.6640134,0.97169846,0.94818604,High,51-65,1
+Hypertension,No,Yes,No,No,55,Female,1,0,Negative,0.6640134,-0.72391534,-2.1017396,Medium,51-65,1
+Liver Disease,No,Yes,Yes,No,55,Male,2,0,Negative,0.6640134,0.97169846,-2.1017396,High,51-65,2
+Marfan Syndrome,No,No,Yes,No,55,Male,2,2,Negative,0.6640134,0.97169846,0.94818604,Medium,51-65,1
+Migraine,No,Yes,Yes,Yes,55,Female,1,0,Negative,0.6640134,-0.72391534,-2.1017396,Medium,51-65,3
+Osteoporosis,No,No,Yes,No,55,Male,2,1,Negative,0.6640134,0.97169846,-0.5767768,Medium,51-65,1
+Parkinson's Disease,No,No,Yes,No,55,Female,1,0,Negative,0.6640134,-0.72391534,-2.1017396,High,51-65,1
+Anxiety Disorders,Yes,Yes,No,No,55,Female,1,0,Positive,0.6640134,-0.72391534,-2.1017396,Medium,51-65,2
+Coronary Artery Disease,No,No,Yes,No,55,Female,1,1,Positive,0.6640134,-0.72391534,-0.5767768,High,51-65,1
+Hemorrhoids,No,No,No,No,55,Female,2,2,Positive,0.6640134,0.97169846,0.94818604,Medium,51-65,0
+Hypertension,Yes,No,Yes,No,55,Male,2,1,Positive,0.6640134,0.97169846,-0.5767768,Medium,51-65,2
+Hypothyroidism,No,No,Yes,No,55,Female,2,2,Positive,0.6640134,0.97169846,0.94818604,Medium,51-65,1
+Osteoarthritis,Yes,Yes,No,No,55,Female,2,2,Positive,0.6640134,0.97169846,0.94818604,Medium,51-65,2
+Osteoporosis,Yes,No,Yes,Yes,55,Male,2,0,Positive,0.6640134,0.97169846,-2.1017396,Medium,51-65,3
+Osteoporosis,No,Yes,Yes,No,55,Female,1,1,Positive,0.6640134,-0.72391534,-0.5767768,Medium,51-65,2
+Osteoporosis,Yes,No,Yes,No,55,Female,1,1,Positive,0.6640134,-0.72391534,-0.5767768,Medium,51-65,2
+Polycystic Ovary Syndrome (PCOS),Yes,Yes,No,No,55,Female,1,1,Positive,0.6640134,-0.72391534,-0.5767768,Medium,51-65,2
+Systemic Lupus Erythematosus (SLE),No,Yes,Yes,No,55,Female,2,2,Positive,0.6640134,0.97169846,0.94818604,Medium,51-65,2
+Typhoid Fever,No,Yes,No,No,55,Male,1,0,Positive,0.6640134,-0.72391534,-2.1017396,Medium,51-65,1
+Influenza,Yes,Yes,Yes,Yes,56,Male,2,2,Positive,0.7405459,0.97169846,0.94818604,Low,51-65,4
+Pneumonia,Yes,Yes,No,Yes,57,Male,1,2,Negative,0.81707853,-0.72391534,0.94818604,Low,51-65,3
+Breast Cancer,No,No,Yes,No,60,Male,2,2,Negative,1.0466763,0.97169846,0.94818604,High,51-65,1
+Coronary Artery Disease,Yes,Yes,No,No,60,Male,2,2,Negative,1.0466763,0.97169846,0.94818604,High,51-65,2
+Hyperthyroidism,No,No,Yes,No,60,Male,1,1,Negative,1.0466763,-0.72391534,-0.5767768,Medium,51-65,1
+Measles,Yes,Yes,No,No,60,Female,2,1,Negative,1.0466763,0.97169846,-0.5767768,Low,51-65,2
+Osteoarthritis,No,Yes,No,Yes,60,Female,1,1,Negative,1.0466763,-0.72391534,-0.5767768,Medium,51-65,2
+Osteomyelitis,No,No,Yes,No,60,Male,1,1,Negative,1.0466763,-0.72391534,-0.5767768,Medium,51-65,1
+Osteoporosis,Yes,No,No,No,60,Male,2,2,Negative,1.0466763,0.97169846,0.94818604,Medium,51-65,1
+Osteoporosis,No,Yes,No,No,60,Male,2,2,Negative,1.0466763,0.97169846,0.94818604,Medium,51-65,1
+Polio,Yes,Yes,Yes,No,60,Male,1,1,Negative,1.0466763,-0.72391534,-0.5767768,Medium,51-65,3
+Asthma,Yes,Yes,Yes,Yes,60,Female,2,2,Positive,1.0466763,0.97169846,0.94818604,Medium,51-65,4
+Chronic Kidney Disease,No,No,Yes,No,60,Female,1,2,Positive,1.0466763,-0.72391534,0.94818604,High,51-65,1
+Hemophilia,No,No,Yes,No,60,Female,1,1,Positive,1.0466763,-0.72391534,-0.5767768,High,51-65,1
+Hepatitis B,No,Yes,Yes,No,60,Male,1,0,Positive,1.0466763,-0.72391534,-2.1017396,Medium,51-65,2
+Hypertension,No,No,Yes,No,60,Female,2,1,Positive,1.0466763,0.97169846,-0.5767768,Medium,51-65,1
+Hypertension,Yes,No,Yes,No,60,Male,2,1,Positive,1.0466763,0.97169846,-0.5767768,Medium,51-65,2
+Hypertension,No,No,No,No,60,Female,2,2,Positive,1.0466763,0.97169846,0.94818604,Medium,51-65,0
+Kidney Cancer,Yes,Yes,Yes,No,60,Female,2,1,Positive,1.0466763,0.97169846,-0.5767768,High,51-65,3
+Kidney Disease,Yes,Yes,Yes,Yes,60,Female,2,2,Positive,1.0466763,0.97169846,0.94818604,High,51-65,4
+Osteoporosis,Yes,No,Yes,No,60,Male,2,1,Positive,1.0466763,0.97169846,-0.5767768,Medium,51-65,2
+Pancreatitis,Yes,Yes,Yes,No,60,Female,2,1,Positive,1.0466763,0.97169846,-0.5767768,High,51-65,3
+Parkinson's Disease,Yes,Yes,No,No,60,Male,2,1,Positive,1.0466763,0.97169846,-0.5767768,High,51-65,2
+Prader-Willi Syndrome,No,No,Yes,No,60,Female,1,1,Positive,1.0466763,-0.72391534,-0.5767768,Medium,51-65,1
+Rheumatoid Arthritis,No,No,Yes,No,60,Female,2,2,Positive,1.0466763,0.97169846,0.94818604,Medium,51-65,1
+Thyroid Cancer,No,No,Yes,No,60,Female,2,2,Positive,1.0466763,0.97169846,0.94818604,High,51-65,1
+Tuberculosis,Yes,Yes,Yes,No,60,Female,2,2,Positive,1.0466763,0.97169846,0.94818604,Medium,51-65,3
+Bladder Cancer,No,No,Yes,No,65,Male,1,1,Negative,1.4293392,-0.72391534,-0.5767768,High,51-65,1
+Diabetes,No,No,Yes,No,65,Male,1,2,Negative,1.4293392,-0.72391534,0.94818604,Medium,51-65,1
+Otitis Media (Ear Infection),Yes,Yes,Yes,No,65,Male,1,1,Negative,1.4293392,-0.72391534,-0.5767768,Low,51-65,3
+Stroke,Yes,No,Yes,No,65,Female,2,0,Negative,1.4293392,0.97169846,-2.1017396,High,51-65,2
+Tourette Syndrome,No,No,Yes,No,65,Male,2,2,Negative,1.4293392,0.97169846,0.94818604,Medium,51-65,1
+Urinary Tract Infection (UTI),Yes,No,Yes,No,65,Male,2,1,Negative,1.4293392,0.97169846,-0.5767768,Medium,51-65,2
+Alzheimer's Disease,No,Yes,No,No,65,Male,1,2,Positive,1.4293392,-0.72391534,0.94818604,High,51-65,1
+Alzheimer's Disease,No,No,Yes,No,65,Female,2,2,Positive,1.4293392,0.97169846,0.94818604,High,51-65,1
+Bronchitis,Yes,No,Yes,Yes,65,Male,2,2,Positive,1.4293392,0.97169846,0.94818604,Low,51-65,3
+Chronic Obstructive Pulmonary Disease (COPD),Yes,No,Yes,Yes,65,Female,2,2,Positive,1.4293392,0.97169846,0.94818604,High,51-65,3
+Dementia,No,No,Yes,No,65,Female,2,2,Positive,1.4293392,0.97169846,0.94818604,High,51-65,1
+Diabetes,Yes,Yes,Yes,No,65,Female,1,2,Positive,1.4293392,-0.72391534,0.94818604,Medium,51-65,3
+Diverticulitis,No,No,Yes,No,65,Female,2,2,Positive,1.4293392,0.97169846,0.94818604,Medium,51-65,1
+Liver Cancer,Yes,Yes,Yes,No,65,Female,2,2,Positive,1.4293392,0.97169846,0.94818604,High,51-65,3
+Lung Cancer,Yes,Yes,Yes,No,65,Female,2,2,Positive,1.4293392,0.97169846,0.94818604,High,51-65,3
+Lung Cancer,Yes,No,Yes,No,65,Female,1,2,Positive,1.4293392,-0.72391534,0.94818604,High,51-65,2
+Mumps,No,No,Yes,No,65,Male,1,2,Positive,1.4293392,-0.72391534,0.94818604,Low,51-65,1
+Osteoporosis,No,Yes,Yes,No,65,Female,2,2,Positive,1.4293392,0.97169846,0.94818604,Medium,51-65,2
+Stroke,Yes,Yes,Yes,No,65,Female,2,2,Positive,1.4293392,0.97169846,0.94818604,High,51-65,3
+Alzheimer's Disease,Yes,No,Yes,No,70,Female,2,1,Negative,1.8120022,0.97169846,-0.5767768,High,66+,2
+Cholecystitis,No,No,Yes,No,70,Male,1,1,Negative,1.8120022,-0.72391534,-0.5767768,Medium,66+,1
+Chronic Obstructive Pulmonary Disease (COPD),No,Yes,Yes,Yes,70,Male,1,2,Negative,1.8120022,-0.72391534,0.94818604,High,66+,3
+Osteoporosis,Yes,No,No,No,70,Male,1,1,Negative,1.8120022,-0.72391534,-0.5767768,Medium,66+,1
+Parkinson's Disease,No,No,Yes,No,70,Male,1,1,Negative,1.8120022,-0.72391534,-0.5767768,High,66+,1
+Prostate Cancer,Yes,Yes,No,No,70,Male,2,1,Negative,1.8120022,0.97169846,-0.5767768,High,66+,2
+Schizophrenia,No,Yes,Yes,No,70,Male,1,1,Negative,1.8120022,-0.72391534,-0.5767768,Medium,66+,2
+Gout,Yes,No,Yes,No,70,Female,1,2,Positive,1.8120022,-0.72391534,0.94818604,Medium,66+,2
+Migraine,No,No,Yes,No,70,Female,1,1,Positive,1.8120022,-0.72391534,-0.5767768,Medium,66+,1
+Stroke,No,Yes,No,No,70,Male,1,2,Positive,1.8120022,-0.72391534,0.94818604,High,66+,1
+Testicular Cancer,No,No,Yes,No,70,Female,2,2,Positive,1.8120022,0.97169846,0.94818604,Medium,66+,1
+Tonsillitis,Yes,Yes,Yes,No,70,Female,2,2,Positive,1.8120022,0.97169846,0.94818604,Low,66+,3
+Williams Syndrome,No,No,Yes,No,70,Female,1,1,Positive,1.8120022,-0.72391534,-0.5767768,Medium,66+,1
+Stroke,Yes,No,Yes,No,80,Female,2,2,Positive,2.577328,0.97169846,0.94818604,High,66+,2
+Stroke,Yes,No,Yes,No,85,Male,2,2,Positive,2.959991,0.97169846,0.94818604,High,66+,2
+Stroke,Yes,No,Yes,No,90,Female,2,2,Positive,3.3426538,0.97169846,0.94818604,High,66+,2
