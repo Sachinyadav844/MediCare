@@ -1,7 +1,7 @@
 const API_BASE =
   (import.meta as any).env?.VITE_API_BASE_URL ||
   (import.meta as any).env?.VITE_API_BASE ||
-  'http://127.0.0.1:8000';
+  'https://medicare-backend-g51d.onrender.com';
 
 type FetchOptions = RequestInit & { timeout?: number; retries?: number };
 
@@ -71,3 +71,4 @@ export async function postPredict(payload: Record<string, unknown>) {
   }
   return data;
 }
+
