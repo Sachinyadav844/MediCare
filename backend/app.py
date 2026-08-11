@@ -104,3 +104,4 @@ if __name__ == "__main__":
         port=application.config["PORT"],
         debug=application.config["DEBUG"],
     )
+
