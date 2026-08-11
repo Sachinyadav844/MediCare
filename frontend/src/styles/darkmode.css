@@ -1,0 +1,41 @@
+:root[data-theme='dark'] {
+  --background: #071614;
+  --surface: #11281f;
+  --surface-muted: #142f28;
+  --surface-soft: rgba(18, 35, 28, 0.88);
+  --text: #f7fbf7;
+  --muted: #94b8a7;
+  --primary: #16a36a;
+  --primary-dark: #0f7a5a;
+  --secondary: #0f7a5a;
+  --accent: #22c55e;
+  --border: rgba(22, 163, 106, 0.18);
+  --shadow: 0 24px 90px rgba(2, 13, 9, 0.55);
+  --shadow-soft: 0 18px 40px rgba(2, 13, 9, 0.42);
+}
+
+:root[data-theme='dark'] .nav {
+  background: rgba(7, 22, 20, 0.94);
+  border-bottom-color: rgba(22, 163, 106, 0.12);
+}
+
+:root[data-theme='dark'] .card,
+:root[data-theme='dark'] .card--glass,
+:root[data-theme='dark'] .card--soft {
+  border-color: rgba(22, 163, 106, 0.12);
+}
+
+:root[data-theme='dark'] .btn--secondary {
+  background: #12281f;
+  color: var(--text);
+  border-color: rgba(22, 163, 106, 0.15);
+}
+
+:root[data-theme='dark'] .btn--ghost {
+  background: rgba(22, 163, 106, 0.08);
+  color: var(--text);
+}
+
+:root[data-theme='dark'] .site-footer {
+  border-top-color: rgba(22, 163, 106, 0.14);
+}
