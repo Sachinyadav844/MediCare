@@ -72,3 +72,4 @@ export async function postPredict(payload: Record<string, unknown>) {
   return data;
 }
 
+
